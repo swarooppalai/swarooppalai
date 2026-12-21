@@ -401,11 +401,16 @@ def fetch(login, token):
     return body["data"]["user"]
 
 
-def format_age(days):
+def format_age(bday, today):
+    days = max(0, (today - bday).days)
     if days < 365:
         return plural(days, "day")
-    years, rest = divmod(days, 365)
-    return f"{plural(years, 'yr')} {plural(rest, 'day')}"
+    years = today.year - bday.year - ((today.month, today.day) < (bday.month, bday.day))
+    try:
+        anniversary = bday.replace(year=bday.year + years)
+    except ValueError:  # born on 29 Feb
+        anniversary = dt.date(bday.year + years, 3, 1)
+    return f"{plural(years, 'yr')} {plural((today - anniversary).days, 'day')}"
 
 
 def compute_stats(user):
@@ -436,7 +441,7 @@ def compute_stats(user):
         "week": week,
         "streak": streak,
         "love": love,
-        "age": format_age(max(0, (today - bday).days)),
+        "age": format_age(bday, today),
         "owner_name": clean_text(owner) or clean_text(user["login"]) or "me",
         "pet_name": os.environ.get("PET_NAME", "").strip() or "tiny clawd",
     }
