@@ -26,7 +26,7 @@ jobs:
           # Add a PET_TOKEN secret (a token with read:user) if you also want private contributions to count.
           GITHUB_TOKEN: ${{ secrets.PET_TOKEN || secrets.GITHUB_TOKEN }}
           GH_LOGIN: ${{ github.repository_owner }}
-          PET_NAME: "tiny clawd"
+          PET_NAME: "tiny lab"
           PET_OWNER_NAME: "swaroop" # leave empty to use the first word of your GitHub display name
           PET_BIRTHDAY: "" # empty = your GitHub account's creation date
         run: python scripts/pet.py --out assets/pet.svg

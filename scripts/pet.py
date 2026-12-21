@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tiny Clawd: a pixel pet that lives on your GitHub profile and eats your commits.
+"""Tiny Lab: a pixel golden labrador that lives on your GitHub profile and eats your commits.
 
 Usage:
   python scripts/pet.py --out assets/pet.svg            # real data (needs GITHUB_TOKEN + GH_LOGIN)
@@ -8,7 +8,7 @@ Usage:
 Environment variables:
   GITHUB_TOKEN    token used for the GitHub GraphQL API (Actions provides one)
   GH_LOGIN        whose contributions feed the pet (Actions: github.repository_owner)
-  PET_NAME        title shown on the card            (default: "tiny clawd")
+  PET_NAME        title shown on the card            (default: "tiny lab")
   PET_OWNER_NAME  name in the speech bubble          (default: first word of your GitHub name)
   PET_BIRTHDAY    YYYY-MM-DD the pet was born        (default: your account creation date)
 """
@@ -142,46 +142,96 @@ def sprite(rows, palette, ox, oy, s):
 
 # --------------------------------------------------------------------------- the pet
 
-CLAWD_AWAKE = [
-    "..HHHHHHHHH..",
-    "..BBBBBBBBB..",
-    "..BBEBBBEBB..",
-    "..BBEBBBEBB..",
-    "BBBPBBBBBPBBB",
-    "BBBBBBBBBBBBB",
-    "..DDDDDDDDD..",
-    "..L.L...L.L..",
-    "..L.L...L.L..",
+LAB_AWAKE = [
+    ".......HHHHHHH..........",
+    ".....SSHHHHHHHGG........",
+    "....SSSGGGGGGGGGSS......",
+    "...SSGGGGGGGGGGGGSS.....",
+    "...SSGGEWGGGGGEWGSS.....",
+    "...SDGGEEGGGGGEECDS.....",
+    "...SDGGGCCCCCCCCGD......",
+    "....DGGCCCCEENCCC.......",
+    "....DGGCCCCEEECCC.......",
+    ".....GGGCCCKKCCC........",
+    "......GGCCCCCCC.........",
+    "......RRRRRRRRR.........",
+    ".....GGGGCTTGGGG........",
+    "....GGGGGCCTCGGG........",
+    "...GGGGGGCCCCCCGGG......",
+    "...GGGGGGCCCCCCGGG......",
+    "...SSSGGGGCCCCGGGG......",
+    "...SSSGGGGGGGGGGGG......",
+    "...DDDGGGGGG.GGGGG......",
+    "....CCGGGG...GGGG.......",
+    "......CCCC...CCCC.......",
 ]
-CLAWD_ASLEEP = [
-    "..HHHHHHHHH..",
-    "..BBBBBBBBB..",
-    "..BBBBBBBBB..",
-    "..BEEBBBEEB..",
-    "BBBPBBBBBPBBB",
-    "BBBBBBBBBBBBB",
-    "..DDDDDDDDD..",
-    "..L.L...L.L..",
-    "..L.L...L.L..",
+LAB_ASLEEP = [
+    ".......HHHHHHH..........",
+    ".....SSHHHHHHHGG........",
+    "....SSSGGGGGGGGGSS......",
+    "...SSGGGGGGGGGGGGSS.....",
+    "...SSGGGGGGGGGGGGSS.....",
+    "...SDGGKKGGGGGGKKDS.....",
+    "...SDGGGCCCCCCCCGD......",
+    "....DGGCCCCEENCCC.......",
+    "....DGGCCCCEEECCC.......",
+    ".....GGGCCCKKCCC........",
+    "......GGCCCCCCC.........",
+    "......RRRRRRRRR.........",
+    ".....GGGGCTTGGGG........",
+    "....GGGGGCCTCGGG........",
+    "...GGGGGGCCCCCCGGG......",
+    "...GGGGGGCCCCCCGGG......",
+    "...SSSGGGGCCCCGGGG......",
+    "...SSSGGGGGGGGGGGG......",
+    "...DDDGGGGGG.GGGGG......",
+    "....CCGGGG...GGGG.......",
+    "......CCCC...CCCC.......",
 ]
-CLAWD_PALETTE = {
-    "H": "#eb9572",  # highlight
-    "B": "#d97757",  # body
-    "D": "#b65e40",  # belly shade
-    "L": "#9c4b30",  # legs
-    "E": "#1b1b22",  # eyes
-    "P": "#f6ad9c",  # blush
+LAB_PALETTE = {
+    "H": "#fce192",  # bright golden highlight
+    "G": "#f2be54",  # golden coat
+    "S": "#d49735",  # mid-shade (ears, haunch)
+    "D": "#a86e20",  # deep golden shadow
+    "C": "#fff0cc",  # cream muzzle, chest, paws
+    "W": "#ffffff",  # eye shine
+    "E": "#1e1614",  # eyes & nose
+    "N": "#4e3c38",  # nose highlight
+    "K": "#5a381e",  # mouth / closed eyelids
+    "R": "#d93b3b",  # red collar
+    "T": "#ffd54f",  # gold collar tag
+}
+TAIL_UP = [(1, 14), (2, 14), (1, 15), (2, 15), (2, 16)]
+TAIL_DOWN = [(0, 15), (1, 15), (0, 16), (1, 16), (2, 16), (1, 17), (2, 17)]
+TONGUE = [(11, 10), (12, 10), (11, 11)]
+BOWL_FULL = [
+    "..KFK...",
+    ".KFKKF..",
+    "BBBBBBBB",
+    ".DDDDDD.",
+]
+BOWL_EMPTY = [
+    "........",
+    ".DDDDDD.",
+    "BBBBBBBB",
+    ".DDDDDD.",
+]
+BOWL_PALETTE = {
+    "K": "#8c5228",  # kibble
+    "F": "#b8733e",  # kibble highlight
+    "B": "#e05252",  # bowl body
+    "D": "#9e2f2f",  # bowl rim/shade
 }
 HEART = [".##.##.", "#######", "#######", ".#####.", "..###..", "...#..."]
 CLOUD = ["....####....", "..########..", "############"]
 
 MOODS = {
-    # mood: (bob seconds, hearts, caption line 1, caption line 2)
-    "ecstatic": (0.5, 3, "it's bouncing off the walls", "you've been feeding it well"),
-    "happy": (0.8, 1, "it hoards my commits", "no commits, it naps"),
-    "content": (1.2, 0, "belly full, feeling cozy", "no commits, it naps"),
-    "peckish": (1.8, 0, "it's eyeing my keyboard", "no commits, it naps"),
-    "hungry": (2.6, 0, "it's getting a little hungry", "one commit would do"),
+    # mood: (wag seconds, hearts, caption line 1, caption line 2)
+    "ecstatic": (0.35, 3, "tail going 100 mph", "you've been feeding it well"),
+    "happy": (0.55, 1, "it hoards my commits", "no commits, it naps"),
+    "content": (0.9, 0, "belly full, feeling cozy", "no commits, it naps"),
+    "peckish": (1.5, 0, "it's eyeing my keyboard", "no commits, it naps"),
+    "hungry": (2.2, 0, "it's getting a little hungry", "one commit would do"),
     "napping": (0, 0, "shh, it's napping", "a commit will wake it up"),
 }
 
@@ -254,38 +304,62 @@ def render(stats):
     for gx in range(SX + 10, SX + SW, 46):
         p.append(f'<rect x="{gx}" y="{GY + 14}" width="8" height="4" fill="#24439a"/>')
 
-    # the pet
-    S = 14
-    CX, CY = SX + 44, GY - 9 * S + 4
-    p.append(f'<rect x="{CX + 2 * S}" y="{GY + 6}" width="{9 * S}" height="6" fill="#122a6b"/>')
+    # the pet (golden labrador)
+    S = 7
+    CX, CY = SX + 34, GY - 21 * S + 4
+    p.append(f'<rect x="{CX + 3 * S}" y="{GY + 5}" width="{16 * S}" height="6" fill="#122a6b"/>')
     asleep = mood == "napping"
-    body = sprite(CLAWD_ASLEEP if asleep else CLAWD_AWAKE, CLAWD_PALETTE, CX, CY, S)
+    body = sprite(LAB_ASLEEP if asleep else LAB_AWAKE, LAB_PALETTE, CX, CY, S)
+
     if asleep:
+        tail = pixel_path(TAIL_DOWN, CX, CY, S, LAB_PALETTE["S"])
         anim = (
             '<animateTransform attributeName="transform" type="translate" values="0 0;0 2" '
             'keyTimes="0;0.5" dur="3s" calcMode="discrete" repeatCount="indefinite"/>'
         )
-        p.append(f'<g>{body}{anim}</g>')
+        p.append(f'<g>{tail}{body}{anim}</g>')
     else:
-        # blink: the top pixel of each eye briefly turns into body colour
-        lid = pixel_path([(4, 2), (8, 2)], CX, CY, S, CLAWD_PALETTE["B"])
+        t_up = pixel_path(TAIL_UP, CX, CY, S, LAB_PALETTE["G"])
+        t_dn = pixel_path(TAIL_DOWN, CX, CY, S, LAB_PALETTE["S"])
+        wag_up = (
+            f'<g>{t_up}<animate attributeName="opacity" values="1;0" '
+            f'keyTimes="0;0.5" dur="{bob}s" calcMode="discrete" repeatCount="indefinite"/></g>'
+        )
+        wag_dn = (
+            f'<g opacity="0">{t_dn}<animate attributeName="opacity" values="0;1" '
+            f'keyTimes="0;0.5" dur="{bob}s" calcMode="discrete" repeatCount="indefinite"/></g>'
+        )
+        # blink: cover eyes with golden coat briefly
+        lid = pixel_path([(7, 4), (8, 4), (7, 5), (8, 5), (13, 4), (14, 4), (13, 5), (14, 5)], CX, CY, S, LAB_PALETTE["G"])
         blink = (
             f'<g opacity="0">{lid}<animate attributeName="opacity" values="0;1;0" '
             f'keyTimes="0;0.93;0.97" dur="4.2s" calcMode="discrete" repeatCount="indefinite"/></g>'
         )
+        pant = ""
+        if mood in ("ecstatic", "happy"):
+            tongue = pixel_path(TONGUE, CX, CY, S, "#ff7a9a")
+            pant = (
+                f'<g opacity="0">{tongue}<animate attributeName="opacity" values="0;1" '
+                f'keyTimes="0;0.5" dur="0.7s" calcMode="discrete" repeatCount="indefinite"/></g>'
+            )
+        bob_dur = fmt(bob * 1.4)
         anim = (
-            f'<animateTransform attributeName="transform" type="translate" values="0 0;0 -{S // 2}" '
-            f'keyTimes="0;0.5" dur="{bob}s" calcMode="discrete" repeatCount="indefinite"/>'
+            f'<animateTransform attributeName="transform" type="translate" values="0 0;0 -4" '
+            f'keyTimes="0;0.5" dur="{bob_dur}s" calcMode="discrete" repeatCount="indefinite"/>'
         )
-        p.append(f'<g>{body}{blink}{anim}</g>')
+        p.append(f'<g>{wag_up}{wag_dn}{body}{blink}{pant}{anim}</g>')
+
+    # food bowl
+    bowl = BOWL_FULL if mood in ("ecstatic", "happy", "content") else BOWL_EMPTY
+    p.append(sprite(bowl, BOWL_PALETTE, CX + 22 * S + 8, GY - 4 * 5 + 4, 5))
 
     # floating hearts / zzz
     for i in range(hearts):
-        hx = CX + 9 * S + (i % 2) * 22 - 10 * (i // 2)
+        hx = CX + 17 * S + (i % 2) * 20 - 10 * (i // 2)
         dur = 2.4
         begin = fmt(i * dur / max(hearts, 1))
         p.append(
-            f'<g opacity="0">{sprite(HEART, {"#": "#ff7a9a"}, hx, CY - 6, 3)}'
+            f'<g opacity="0">{sprite(HEART, {"#": "#ff7a9a"}, hx, CY - 4, 3)}'
             f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="{dur}s" begin="{begin}s" repeatCount="indefinite"/>'
             f'<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 -32;0 -48" '
             f'calcMode="discrete" dur="{dur}s" begin="{begin}s" repeatCount="indefinite"/></g>'
@@ -293,7 +367,7 @@ def render(stats):
     if asleep:
         for i in range(3):
             zp, _ = layout_text([("z", "#c9d8ff")])
-            zx, zy, s = CX + 9 * S + 4 + i * 16, CY - 4 - i * 14, 2 + i * 0.5
+            zx, zy, s = CX + 17 * S + 4 + i * 16, CY - 2 - i * 14, 2 + i * 0.5
             begin = fmt(i * 0.9)
             p.append(
                 f'<g opacity="0">{pixel_path(zp["#c9d8ff"], zx, zy, s, "#c9d8ff")}'
@@ -443,7 +517,7 @@ def compute_stats(user):
         "love": love,
         "age": format_age(bday, today),
         "owner_name": clean_text(owner) or clean_text(user["login"]) or "me",
-        "pet_name": os.environ.get("PET_NAME", "").strip() or "tiny clawd",
+        "pet_name": os.environ.get("PET_NAME", "").strip() or "tiny lab",
     }
 
 
@@ -469,7 +543,7 @@ def main():
             mood=args.demo,
             age="12 days",
             owner_name=clean_text(os.environ.get("PET_OWNER_NAME", "") or "friend"),
-            pet_name=os.environ.get("PET_NAME", "") or "tiny clawd",
+            pet_name=os.environ.get("PET_NAME", "") or "tiny lab",
         )
     else:
         login = os.environ.get("GH_LOGIN") or os.environ.get("GITHUB_REPOSITORY_OWNER")

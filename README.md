@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/pet.svg" alt="tiny clawd, a pixel pet that eats my commits" width="100%">
+  <img src="assets/pet.svg" alt="tiny lab, a pixel golden labrador that eats my commits" width="100%">
 </p>
 
 <p align="center"><sub>a tiny pixel pet that eats my commits, redrawn every 6 hours</sub></p>
