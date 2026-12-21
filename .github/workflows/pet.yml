@@ -28,7 +28,7 @@ jobs:
           GH_LOGIN: ${{ github.repository_owner }}
           PET_NAME: "tiny clawd"
           PET_OWNER_NAME: "swaroop" # leave empty to use the first word of your GitHub display name
-          PET_BIRTHDAY: "2026-12-21"
+          PET_BIRTHDAY: "" # empty = your GitHub account's creation date
         run: python scripts/pet.py --out assets/pet.svg
 
       - name: Commit if it changed
