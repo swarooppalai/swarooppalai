@@ -1,0 +1,42 @@
+name: feed the pet
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/pet.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Draw the pet
+        env:
+          # Add a PET_TOKEN secret (a token with read:user) if you also want private contributions to count.
+          GITHUB_TOKEN: ${{ secrets.PET_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+          PET_NAME: "tiny clawd"
+          PET_OWNER_NAME: "swaroop" # leave empty to use the first word of your GitHub display name
+          PET_BIRTHDAY: "2026-12-21"
+        run: python scripts/pet.py --out assets/pet.svg
+
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pet.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "feed the pet"
+            git push
+          fi

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-labelledby="t">
+<title id="t">tiny clawd is happy. 18 contributions this week, 6 day streak.</title>
+<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><rect x="6" y="6" width="2" height="2" fill="#3556b8"/></pattern><clipPath id="scene"><rect x="32" y="60" width="476" height="232"/></clipPath></defs>
+<rect x="1" y="1" width="838" height="318" rx="20" fill="#0b1a33" stroke="#1f3b66" stroke-width="1.5"/>
+<text x="36" y="40" fill="#6ea8fe" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="2">TINY CLAWD</text>
+<rect x="28" y="56" width="484" height="240" fill="#10245e"/>
+<g clip-path="url(#scene)" shape-rendering="crispEdges">
+<rect x="32" y="60" width="476" height="232" fill="#22409a"/>
+<rect x="32" y="60" width="476" height="232" fill="url(#dots)"/>
+<g><path fill="#3d62d1" d="M96 76h24v6h-24zM84 82h48v6h-48zM72 88h72v6h-72z"/><animateTransform attributeName="transform" type="translate" values="0 0;60 0;0 0" dur="26s" repeatCount="indefinite"/></g>
+<g><path fill="#3d62d1" d="M406 68h24v6h-24zM394 74h48v6h-48zM382 80h72v6h-72z"/><animateTransform attributeName="transform" type="translate" values="0 0;-50 0;0 0" dur="34s" repeatCount="indefinite"/></g>
+<rect x="32" y="258" width="476" height="34" fill="#1a3480"/>
+<rect x="32" y="258" width="476" height="4" fill="#3a5fd0"/>
+<rect x="42" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="88" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="134" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="180" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="226" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="272" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="318" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="364" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="410" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="456" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="502" y="272" width="8" height="4" fill="#24439a"/>
+<rect x="104" y="264" width="126" height="6" fill="#122a6b"/>
+<g><path fill="#eb9572" d="M104 136h126v14h-126z"/><path fill="#d97757" d="M104 150h126v14h-126zM104 164h28v14h-28zM146 164h42v14h-42zM202 164h28v14h-28zM104 178h28v14h-28zM146 178h42v14h-42zM202 178h28v14h-28zM76 192h42v14h-42zM132 192h70v14h-70zM216 192h42v14h-42zM76 206h182v14h-182z"/><path fill="#1b1b22" d="M132 164h14v14h-14zM188 164h14v14h-14zM132 178h14v14h-14zM188 178h14v14h-14z"/><path fill="#f6ad9c" d="M118 192h14v14h-14zM202 192h14v14h-14z"/><path fill="#b65e40" d="M104 220h126v14h-126z"/><path fill="#9c4b30" d="M104 234h14v14h-14zM132 234h14v14h-14zM188 234h14v14h-14zM216 234h14v14h-14zM104 248h14v14h-14zM132 248h14v14h-14zM188 248h14v14h-14zM216 248h14v14h-14z"/><g opacity="0"><path fill="#d97757" d="M132 164h14v14h-14zM188 164h14v14h-14z"/><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.93;0.97" dur="4.2s" calcMode="discrete" repeatCount="indefinite"/></g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7" keyTimes="0;0.5" dur="0.8s" calcMode="discrete" repeatCount="indefinite"/></g>
+<g opacity="0"><path fill="#ff7a9a" d="M205 130h6v3h-6zM214 130h6v3h-6zM202 133h21v3h-21zM202 136h21v3h-21zM205 139h15v3h-15zM208 142h9v3h-9zM211 145h3v3h-3z"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="2.4s" begin="0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 -32;0 -48" calcMode="discrete" dur="2.4s" begin="0s" repeatCount="indefinite"/></g>
+<rect x="284" y="96" width="208" height="80" fill="#0f1f4a"/>
+<rect x="280" y="100" width="216" height="72" fill="#0f1f4a"/>
+<rect x="284" y="100" width="208" height="72" fill="#f8fafc"/>
+<rect x="288" y="168" width="200" height="4" fill="#cbd5e1"/>
+<path fill="#0f1f4a" d="M280 152h4v4h-4zM276 156h4v4h-4zM272 160h4v4h-4zM280 160h4v4h-4zM268 164h16v4h-16z"/>
+<path fill="#f8fafc" d="M280 156h4v4h-4zM276 160h4v4h-4z"/>
+<rect x="284" y="156" width="4" height="8" fill="#f8fafc"/>
+<path fill="#0f172a" d="M296 124.09h2.83v2.83h-2.83zM315.82 124.09h2.83v2.83h-2.83zM346.95 124.09h2.83v2.83h-2.83zM355.45 124.09h2.83v2.83h-2.83zM296 126.92h2.83v2.83h-2.83zM355.45 126.92h2.83v2.83h-2.83zM296 129.75h11.32v2.83h-11.32zM312.98 129.75h5.66v2.83h-5.66zM344.12 129.75h5.66v2.83h-5.66zM361.11 129.75h5.66v2.83h-5.66zM369.6 129.75h2.83v2.83h-2.83zM296 132.58h2.83v2.83h-2.83zM307.32 132.58h2.83v2.83h-2.83zM315.82 132.58h2.83v2.83h-2.83zM346.95 132.58h2.83v2.83h-2.83zM361.11 132.58h2.83v2.83h-2.83zM366.77 132.58h2.83v2.83h-2.83zM372.43 132.58h2.83v2.83h-2.83zM296 135.42h2.83v2.83h-2.83zM307.32 135.42h2.83v2.83h-2.83zM315.82 135.42h2.83v2.83h-2.83zM327.14 135.42h2.83v2.83h-2.83zM346.95 135.42h2.83v2.83h-2.83zM361.11 135.42h2.83v2.83h-2.83zM366.77 135.42h2.83v2.83h-2.83zM372.43 135.42h2.83v2.83h-2.83zM296 138.25h2.83v2.83h-2.83zM307.32 138.25h2.83v2.83h-2.83zM315.82 138.25h2.83v2.83h-2.83zM327.14 138.25h2.83v2.83h-2.83zM346.95 138.25h2.83v2.83h-2.83zM361.11 138.25h2.83v2.83h-2.83zM366.77 138.25h2.83v2.83h-2.83zM372.43 138.25h2.83v2.83h-2.83zM296 141.08h2.83v2.83h-2.83zM307.32 141.08h2.83v2.83h-2.83zM312.98 141.08h8.49v2.83h-8.49zM324.31 141.08h2.83v2.83h-2.83zM344.12 141.08h8.49v2.83h-8.49zM361.11 141.08h2.83v2.83h-2.83zM366.77 141.08h2.83v2.83h-2.83zM372.43 141.08h2.83v2.83h-2.83z"/>
+<path fill="#2563eb" d="M395.08 124.09h5.66v2.83h-5.66zM423.38 124.09h2.83v2.83h-2.83zM477.17 124.09h2.83v2.83h-2.83zM392.25 126.92h2.83v2.83h-2.83zM477.17 126.92h2.83v2.83h-2.83zM389.42 129.75h11.32v2.83h-11.32zM403.57 129.75h2.83v2.83h-2.83zM409.23 129.75h5.66v2.83h-5.66zM420.55 129.75h5.66v2.83h-5.66zM434.71 129.75h8.49v2.83h-8.49zM448.86 129.75h11.32v2.83h-11.32zM468.68 129.75h11.32v2.83h-11.32zM392.25 132.58h2.83v2.83h-2.83zM403.57 132.58h5.66v2.83h-5.66zM414.89 132.58h2.83v2.83h-2.83zM423.38 132.58h2.83v2.83h-2.83zM431.88 132.58h2.83v2.83h-2.83zM443.2 132.58h2.83v2.83h-2.83zM448.86 132.58h2.83v2.83h-2.83zM460.18 132.58h2.83v2.83h-2.83zM465.85 132.58h2.83v2.83h-2.83zM477.17 132.58h2.83v2.83h-2.83zM392.25 135.42h2.83v2.83h-2.83zM403.57 135.42h2.83v2.83h-2.83zM423.38 135.42h2.83v2.83h-2.83zM431.88 135.42h14.15v2.83h-14.15zM448.86 135.42h2.83v2.83h-2.83zM460.18 135.42h2.83v2.83h-2.83zM465.85 135.42h2.83v2.83h-2.83zM477.17 135.42h2.83v2.83h-2.83zM392.25 138.25h2.83v2.83h-2.83zM403.57 138.25h2.83v2.83h-2.83zM423.38 138.25h2.83v2.83h-2.83zM431.88 138.25h2.83v2.83h-2.83zM448.86 138.25h2.83v2.83h-2.83zM460.18 138.25h2.83v2.83h-2.83zM465.85 138.25h2.83v2.83h-2.83zM477.17 138.25h2.83v2.83h-2.83zM392.25 141.08h2.83v2.83h-2.83zM403.57 141.08h2.83v2.83h-2.83zM420.55 141.08h8.49v2.83h-8.49zM434.71 141.08h8.49v2.83h-8.49zM448.86 141.08h2.83v2.83h-2.83zM460.18 141.08h2.83v2.83h-2.83zM468.68 141.08h11.32v2.83h-11.32z"/>
+</g>
+<text x="540" y="112" fill="#6ea8fe" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" letter-spacing="1.5">MOOD</text>
+<text x="668" y="112" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14">happy</text>
+<text x="540" y="142" fill="#6ea8fe" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" letter-spacing="1.5">FED THIS WEEK</text>
+<text x="668" y="142" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14">18 contributions</text>
+<text x="540" y="172" fill="#6ea8fe" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" letter-spacing="1.5">STREAK</text>
+<text x="668" y="172" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14">6 days</text>
+<text x="540" y="202" fill="#6ea8fe" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" letter-spacing="1.5">AGE</text>
+<text x="668" y="202" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14">12 days</text>
+<text x="540" y="232" fill="#6ea8fe" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" letter-spacing="1.5">LOVE</text>
+<rect x="668" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="683" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="698" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="713" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="728" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="743" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="758" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="773" y="221" width="12" height="12" fill="#6ea8fe"/>
+<rect x="788.75" y="221.75" width="10.5" height="10.5" fill="none" stroke="#3b5998" stroke-width="1.5"/>
+<rect x="803.75" y="221.75" width="10.5" height="10.5" fill="none" stroke="#3b5998" stroke-width="1.5"/>
+<text x="540" y="268" fill="#8ba3c7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14">it hoards my commits</text>
+<text x="540" y="290" fill="#8ba3c7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14">no commits, it naps</text>
+</svg>
