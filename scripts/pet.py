@@ -68,6 +68,7 @@ FONT = {
     "_": [".....", ".....", ".....", ".....", ".....", ".....", "#####"],
 }
 SPACE_WIDTH = 3
+DESCENDERS = set("gjpqy")  # drawn one row lower so their tails hang below the line
 
 
 def glyph(ch):
@@ -79,7 +80,8 @@ def glyph(ch):
         return None
     cols = [c for c in range(5) if any(r[c] == "#" for r in rows)]
     lo, hi = min(cols), max(cols)
-    pixels = [(c - lo, y) for y, r in enumerate(rows) for c in range(5) if r[c] == "#"]
+    drop = 1 if ch in DESCENDERS else 0
+    pixels = [(c - lo, y + drop) for y, r in enumerate(rows) for c in range(5) if r[c] == "#"]
     return pixels, hi - lo + 1
 
 
@@ -326,7 +328,7 @@ def render(stats):
         l2, b = layout_text([(name, blue)])
         s = max(1, min(3.5, inner_w / max(a, b, 1)))
         lines = [(l1, a), (l2, b)]
-    line_h = 7 * s
+    line_h = 8 * s
     gap = 3 * s
     total_h = len(lines) * line_h + (len(lines) - 1) * gap
     ty0 = BY + (BH - B - total_h) / 2
